@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" shape-rendering="crispEdges">
+
+  <!-- Background - dark green game style -->
+  <rect width="512" height="512" fill="#1a3a1a"/>
+
+  <!-- Outer border -->
+  <rect x="16" y="16" width="480" height="480" fill="none" stroke="#44aa44" stroke-width="16"/>
+
+  <!-- Inner corner accents -->
+  <rect x="16" y="16" width="48" height="16" fill="#44aa44"/>
+  <rect x="16" y="16" width="16" height="48" fill="#44aa44"/>
+  <rect x="448" y="16" width="48" height="16" fill="#44aa44"/>
+  <rect x="480" y="16" width="16" height="48" fill="#44aa44"/>
+  <rect x="16" y="480" width="48" height="16" fill="#44aa44"/>
+  <rect x="16" y="448" width="16" height="48" fill="#44aa44"/>
+  <rect x="448" y="480" width="48" height="16" fill="#44aa44"/>
+  <rect x="480" y="448" width="16" height="48" fill="#44aa44"/>
+
+  <!-- ═══ TORE PIXEL ART ═══ -->
+  <!-- Scale: 1 pixel unit = 16px, character centred around x=256 -->
+
+  <!-- BEANIE (powered - pink/magenta) -->
+  <rect x="160" y="80"  width="192" height="16" fill="#cc2266"/>
+  <rect x="152" y="96"  width="208" height="16" fill="#cc2266"/>
+  <rect x="152" y="112" width="208" height="32" fill="#bb1155"/>
+  <!-- Beanie ribbing -->
+  <rect x="160" y="112" width="16" height="32" fill="#991144"/>
+  <rect x="208" y="112" width="16" height="32" fill="#991144"/>
+  <rect x="256" y="112" width="16" height="32" fill="#991144"/>
+  <rect x="304" y="112" width="16" height="32" fill="#991144"/>
+  <!-- Beanie brim -->
+  <rect x="144" y="144" width="224" height="16" fill="#ee3388"/>
+  <!-- Beanie sparkles -->
+  <rect x="136" y="72"  width="16" height="16" fill="#ffffff"/>
+  <rect x="360" y="72"  width="16" height="16" fill="#ffffff"/>
+  <rect x="248" y="56"  width="16" height="16" fill="#ffaadd"/>
+
+  <!-- BALD HEAD (shiny) -->
+  <rect x="160" y="160" width="192" height="144" fill="#e8b480"/>
+  <!-- Head shine -->
+  <rect x="176" y="168" width="80" height="16" fill="#f5d8b0"/>
+  <rect x="176" y="168" width="32" height="16" fill="#fce8c8"/>
+  <!-- Side of head / ears -->
+  <rect x="144" y="192" width="16" height="80" fill="#e8b480"/>
+  <rect x="352" y="192" width="16" height="80" fill="#e8b480"/>
+
+  <!-- EARRING (right ear, gold) -->
+  <rect x="368" y="240" width="16" height="16" fill="#ffcc00"/>
+  <rect x="368" y="256" width="16" height="16" fill="#ffcc00"/>
+
+  <!-- EYES (white + iris) -->
+  <rect x="176" y="208" width="64" height="48" fill="#ffffff"/>
+  <rect x="272" y="208" width="64" height="48" fill="#ffffff"/>
+  <!-- Iris blue -->
+  <rect x="192" y="216" width="32" height="32" fill="#2244aa"/>
+  <rect x="288" y="216" width="32" height="32" fill="#2244aa"/>
+  <!-- Pupil -->
+  <rect x="200" y="224" width="16" height="16" fill="#000000"/>
+  <rect x="296" y="224" width="16" height="16" fill="#000000"/>
+  <!-- Eye shine -->
+  <rect x="200" y="224" width="8" height="8" fill="#ffffff"/>
+  <rect x="296" y="224" width="8" height="8" fill="#ffffff"/>
+
+  <!-- GLASSES (round wire frames - rect approximation) -->
+  <!-- Left lens frame -->
+  <rect x="168" y="204" width="80" height="8"  fill="#cccccc"/>
+  <rect x="168" y="252" width="80" height="8"  fill="#cccccc"/>
+  <rect x="168" y="204" width="8"  height="56" fill="#cccccc"/>
+  <rect x="240" y="204" width="8"  height="56" fill="#cccccc"/>
+  <!-- Right lens frame -->
+  <rect x="264" y="204" width="80" height="8"  fill="#cccccc"/>
+  <rect x="264" y="252" width="80" height="8"  fill="#cccccc"/>
+  <rect x="264" y="204" width="8"  height="56" fill="#cccccc"/>
+  <rect x="336" y="204" width="8"  height="56" fill="#cccccc"/>
+  <!-- Bridge -->
+  <rect x="248" y="224" width="16" height="8"  fill="#cccccc"/>
+  <!-- Temples -->
+  <rect x="136" y="220" width="32" height="8"  fill="#cccccc"/>
+  <rect x="344" y="220" width="32" height="8"  fill="#cccccc"/>
+
+  <!-- BEARD (full, brown) -->
+  <!-- Cheek stubble -->
+  <rect x="160" y="272" width="48" height="48" fill="#8a4a18"/>
+  <rect x="304" y="272" width="48" height="48" fill="#8a4a18"/>
+  <!-- Main beard -->
+  <rect x="160" y="288" width="192" height="80" fill="#6a3808"/>
+  <rect x="152" y="304" width="208" height="64" fill="#6a3808"/>
+  <!-- Moustache -->
+  <rect x="192" y="272" width="128" height="32" fill="#5a2a00"/>
+  <!-- Beard bottom round -->
+  <rect x="168" y="352" width="176" height="32" fill="#6a3808"/>
+  <rect x="184" y="368" width="144" height="16" fill="#5a2a00"/>
+
+  <!-- NECK -->
+  <rect x="224" y="384" width="64" height="48" fill="#e8b480"/>
+
+  <!-- BODY / SHIRT (blue) -->
+  <rect x="144" y="432" width="224" height="48" fill="#3a6acc"/>
+  <!-- Collar -->
+  <rect x="224" y="432" width="64" height="24" fill="#eeeeee"/>
+
+  <!-- TITLE TEXT bottom -->
+  <text x="256" y="500" 
+        font-family="monospace" 
+        font-size="28" 
+        font-weight="bold"
+        fill="#ffec00" 
+        text-anchor="middle"
+        letter-spacing="2">TORE PÅ TUR</text>
+
+</svg>

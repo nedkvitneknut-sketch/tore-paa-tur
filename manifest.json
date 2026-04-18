@@ -1,0 +1,26 @@
+{
+  "name": "Tore på tur",
+  "short_name": "Tore på tur",
+  "description": "Rock Me Dry! – eit pikselspel med Tore",
+  "start_url": "./tore-spel.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#1a3a1a",
+  "theme_color": "#1a3a1a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "entertainment"],
+  "lang": "no"
+}
